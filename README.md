@@ -1,16 +1,35 @@
-## Hi there 👋
+# Ram-Kulkarni-
+## Hi, I'm Ram Kulkarni 👋
 
-<!--
-**ram1251030254-sys/ram1251030254-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ B.Tech Computer Science (AI & ML) student at VIT Pune  
+ Passionate about Artificial Intelligence & Computer Vision  
+ Currently learning Python, C, and problem-solving fundamentals  
+ Building real-world AI projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+###  Projects
+ 1.Ultrasonic Helmet Detector using YOLOv8  
+Smart road safety system that detects helmet usage using computer vision.
+ 2.Pick and Drop Robotic Arm Simulation
+
+---
+
+###  Skills
+- Python (Learning)
+- C Programming
+- Computer Vision Basics
+- Machine Learning Fundamentals
+- Git & GitHub
+
+---
+
+###  Currently Learning
+- Data Structures
+- AI & ML fundamentals
+- Real-world computer vision systems
+
+---
+
+###  Connect with me
+LinkedIn: (https://www.linkedin.com/in/ram-kulkarni-44a3743b1/)
