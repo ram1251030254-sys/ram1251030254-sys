@@ -9,9 +9,9 @@
 ---
 
 ###  Projects
- 1.Ultrasonic Helmet Detector using YOLOv8  
+ -1.Ultrasonic Helmet Detector using YOLOv8  
 Smart road safety system that detects helmet usage using computer vision.
- 2.Pick and Drop Robotic Arm Simulation
+ -2.Pick and Drop Robotic Arm Simulation
 
 ---
 
